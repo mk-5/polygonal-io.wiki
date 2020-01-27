@@ -1,5 +1,4 @@
-#### Attributes 
-|DSL atribute|Description|Default|
+ |DSL atribute|Description|Default|
 |--|--|--|
 |`sourcesDir`| Relative path to the sources. Required | `file('src/main/java')` |
 |`basePackage`| The level0 / package where polygons are stored. Your polygonal architecture starts here. Required | `` |
